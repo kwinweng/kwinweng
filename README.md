@@ -22,8 +22,6 @@ Product & AI builder. 在 AI、量化、个人工具之间反复折腾，喜欢�
 ### 🧪 实验 & 玩具
 
 - [ai-news-radar](https://github.com/kwinweng/ai-news-radar) — 团队向 AI 资讯看板，GitHub Actions 自动更新
-- [investment-assistant](https://github.com/kwinweng/investment-assistant) — 个人资产管理 + akshare 拉行情
-- [codex-part2-h5](https://github.com/kwinweng/codex-part2-h5) — Codex Full Course 配套 H5
 
 ### 🧭 关注方向
 
