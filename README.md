@@ -12,8 +12,8 @@ Product & AI builder. 在 AI、量化、个人工具之间反复折腾，喜欢�
 | Project | 说明 | Stack |
 |---|---|---|
 | [Portfolio](https://github.com/kwinweng/Portfolio) | 个人主页，B2 Personal Console 风格 | Next.js 16 · TS · Tailwind v4 |
+| [ai-quant-copilot](https://github.com/kwinweng/ai-quant-copilot) | 美股量化因子研究与回测工具 — [aiquant.kwinweng.com](https://aiquant.kwinweng.com) | Next.js · Prisma · DeepSeek |
 | [research_report_program](https://github.com/kwinweng/research_report_program) | AI 产业转折点 HTML 报告生成站 | Next.js · OpenAI · Kimi |
-| AI Quant Copilot · *private* | 美股量化因子研究与回测工具 | Next.js · Prisma · DeepSeek |
 | Weekly Plan V3 · *private* | 个人执行系统：本周主线 + 每日三件事 | Next.js · Prisma · Postgres |
 | Income Expense Tracker · *private* | 6,600+ 条真实流水的个人收支分析仪表盘 | Fastify · React · ECharts |
 
