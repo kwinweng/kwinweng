@@ -1,31 +1,20 @@
-## 👋 KWIN WENG / 阿欢
+# 你好，我是阿欢
 
-Product & AI builder. 在 AI、量化、个人工具之间反复折腾，喜欢用代码把混乱的事情变可量化、可执行的系统。
+我做 AI 应用和个人工具，尤其喜欢解决一类问题：信息散在不同地方，想找、想读、想回看时不够方便。
 
-🌐 个人主页：**[kwinweng.com](https://kwinweng.com)**
-📬 联系：kwinweng@gmail.com
+最近在做「拾光」系列：用热榜浏览当下资讯，用笔记回看值得留存的内容，用影库发现电影和记录观影。我也在这些项目里练习怎么让一个工具不止有页面，还能持续更新内容、发布和维护。
 
----
+[个人网站](https://kwinweng.com)
 
-### 🛠️ 正在构建
+## 代表项目
 
-| Project | 说明 | Stack |
-|---|---|---|
-| [ai-quant-copilot](https://github.com/kwinweng/ai-quant-copilot) | 量化因子研究与回测工具 — [aiquant.kwinweng.com](https://aiquant.kwinweng.com) | Next.js · Prisma · DeepSeek |
-| [research_report_program](https://github.com/kwinweng/research_report_program) | 行研报告生成器 | Next.js · OpenAI · Kimi |
+| 项目 | 我在解决什么问题 | 入口 |
+| --- | --- | --- |
+| **拾光热榜** | 把分散在不同来源的资讯汇到一个站点，按频道浏览，也可以搜索和收藏。仓库包含从采集、整理到静态站点发布的流程。 | [体验](https://news.kwinweng.com/) · [源码](https://github.com/kwinweng/shiguang-hot) |
+| **拾光笔记** | 把视频、播客和文章整理成可搜索的图文笔记，用摘要和时间戳找到重点，再跳回原始来源。 | [体验](https://notes.kwinweng.com/) |
+| **拾光影库** | 浏览电影年度榜单、发现想看的电影、记录观影；背后有一套整理和更新榜单数据的流程。 | [访问影库（需登录）](https://movies.kwinweng.com/) |
+| **个人网站** | 把我的项目和写作放在一个便于浏览的网站里，用 Next.js 和 TypeScript 构建并静态发布。 | [访问](https://kwinweng.com) · [源码](https://github.com/kwinweng/Portfolio) |
 
-> 私有项目部分会在成熟后逐步开源。
+## 历史项目
 
-### 🧪 实验 & 玩具
-
-- [ai-news-radar](https://github.com/kwinweng/ai-news-radar) — AI资讯和热点仪表盘
-
-### 🧭 关注方向
-
-- **AI应用工程**：Claude Code / Codex / agent 工作流，把 LLM 真正嵌入工作流
-- **量化与个人金融**：用数据回答"该买什么"和"钱花去哪了"
-- **数字人**：～
-
----
-
-<sub>This README lives at [kwinweng/kwinweng](https://github.com/kwinweng/kwinweng) and renders on my GitHub profile.</sub>
+- **[AI Quant Copilot](https://github.com/kwinweng/ai-quant-copilot)** — 美股因子研究与策略回测原型，探索把因子分析、历史验证和 AI 辅助研究放在同一个工作流里。已归档。
